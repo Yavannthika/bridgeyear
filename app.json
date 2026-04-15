@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Bridgeyear",
+    "slug": "bridgeyear",
+    "scheme": "bridgeyear",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "android": {
+      "package": "com.hgbytes.bridgeyear"
+    },
+    "extra": {
+      "firebaseApiKey": "",
+      "firebaseAuthDomain": "",
+      "firebaseProjectId": "",
+      "firebaseStorageBucket": "",
+      "firebaseMessagingSenderId": "",
+      "firebaseAppId": "",
+      "firebaseMeasurementId": "",
+      "router": {},
+      "eas": {
+        "projectId": "1dd9773e-1a27-4f01-88d0-a9311daf7ee6"
+      }
+    }
+  }
+}
